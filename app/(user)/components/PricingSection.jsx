@@ -3,8 +3,8 @@ import ColoredBtn from './ColoredBtn';
 
 const PricingSection = async () => {
 
-    const res = await fetch('https://portfolioapi.arafatrony.com/api/getPricing', {cache: 'default'});
-    const pricing = await res.json();
+    // const res = await fetch('https://portfolioapi.arafatrony.com/api/getPricing', {cache: 'default'});
+    // const pricing = await res.json();
     
     return (
         <div className='pricing-section'>
@@ -12,7 +12,7 @@ const PricingSection = async () => {
 
             <div className="container skills-section">
                 <div className="services-cards w-100 d-flex justify-content-between flex-wrap">
-                    {
+                    {/* {
                         pricing.map((price, index) => {
                             return(
                                 <div key={index} className="service-card pricing-card">
@@ -35,7 +35,7 @@ const PricingSection = async () => {
                                 </div>
                             )
                         })
-                    }
+                    } */}
                 </div>
             </div>
         </div>
