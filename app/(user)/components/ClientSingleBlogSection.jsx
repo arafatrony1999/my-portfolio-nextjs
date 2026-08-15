@@ -72,7 +72,7 @@ export default function ClientSingleBlogSection(props) {
                                     <div className="p-3 pb-0">
                                         <div className="blog-title">
                                             <h5>
-                                                {/* <Link href={`/blog/${blog.slug}`}>{blog.title}</Link> */}
+                                                <Link href={`/blog/${blog.slug}`}>{blog.title}</Link>
                                             </h5>
                                         </div>
 
@@ -97,7 +97,7 @@ export default function ClientSingleBlogSection(props) {
                                     <div className="p-3 pb-0">
                                         <div className="blog-title">
                                             <h5>
-                                                {/* <Link href={`/blog/${blog.slug}`}>{blog.title}</Link> */}
+                                                <Link href={`/blog/${blog.slug}`}>{blog.title}</Link>
                                             </h5>
                                         </div>
 
