@@ -25,7 +25,7 @@ const AdminProvider = ( {children} ) => {
         await axios.post('/getAdmin', formData)
         .then((res) => {
             if(res.data === 1){
-                // const stored = localStorage.getItem('admin');
+                const stored = localStorage.getItem('admin');
                 dispatch({ type: 'API_DATA', payload: JSON.parse(stored) });
             }else{
                 logout()
@@ -40,7 +40,7 @@ const AdminProvider = ( {children} ) => {
         dispatch({ type: 'INITIAL_STATE' });
 
         if (typeof window !== "undefined") {
-            // const data = localStorage.getItem('admin') || sessionStorage.getItem('admin');
+            const data = localStorage.getItem('admin') || sessionStorage.getItem('admin');
 
             if (data) {
                 let authFound = JSON.parse(data);
@@ -69,7 +69,7 @@ const AdminProvider = ( {children} ) => {
                 dispatch({type: 'WRONG_CREDENTIAL'})
             }else{
                 if (isChecked) {
-                    // localStorage.setItem('admin', JSON.stringify(res.data));
+                    localStorage.setItem('admin', JSON.stringify(res.data));
                 } else {
                     sessionStorage.setItem('admin', JSON.stringify(res.data));
                 }
@@ -91,7 +91,7 @@ const AdminProvider = ( {children} ) => {
     }
     
     const logout = () => {
-        // localStorage.removeItem('admin');
+        localStorage.removeItem('admin');
         sessionStorage.removeItem('admin');
 
         dispatch({ type: 'LOGOUT' });
