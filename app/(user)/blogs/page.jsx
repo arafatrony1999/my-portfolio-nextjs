@@ -13,9 +13,9 @@ const Blogs = async (props) => {
                 
                 <BigText big='ARTICLES' normal='NEW BLOGS &' colored='INSIGHTS' />
 
-                <Suspense fallback={<BlogsSkeleton />}>
+                {/* <Suspense fallback={<BlogsSkeleton />}>
                     <BlogsFetch name={props.name} type={props.type} />
-                </Suspense>
+                </Suspense> */}
             </div>
         </>
     )
