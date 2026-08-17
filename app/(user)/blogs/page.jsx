@@ -1,3 +1,5 @@
+"use client"
+
 import { Suspense } from "react";
 import BigText from "../components/BigText";
 import HireMeAdd from "../components/HireMeAdd";
