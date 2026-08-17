@@ -481,6 +481,17 @@
     object-fit: contain;
 }
 
+
+.bio-cover{
+    background: #F8F8F8;
+    /* background: #F06233; */
+    padding-bottom: 150px;
+}
+
+.my img{
+  margin-top: -150px;
+}
+
 @media (max-width: 991px){
     .colored-text{
         margin-left: 10px;

@@ -19,11 +19,13 @@ import AboutSection from './components/AboutSection';
 import { Suspense } from 'react';
 import LoadingSkeleton from './components/LoadingSkeleton';
 import SkillSkeleton from './components/SkillSkeleton';
+import Bio from './components/Bio';
 
 
 export default function Home() {
   return (
     <div className='homepage'>
+      <Bio />
       <PageTitle />
       <HomepageIntro />
       <Suspense fallback={<LoadingSkeleton />}>
