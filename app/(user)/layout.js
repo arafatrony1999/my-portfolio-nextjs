@@ -23,7 +23,7 @@ export const metadata = {
     template: "%s | Home - Arafat Rony",
   },
   description:
-    "Welcome to My Awesome Website — a platform where you’ll find amazing content, resources, and updates.",
+    "Welcome to the world of Arafat Rony, a full-time banker and a passionate part-time full-stack web developer.",
   keywords: ["arafat", "arafat rony", "arafatrony", "rony", "sayeed arafat rony", "sayeed", "sayeed arafat"," web developer", "full stack developer", "front end developer", 'back end developer', "javascript", "react", "web development", "software engineer", "software development", "portfolio", "banker and web developer", "city bank", "arafat rony city bank", "arafat city bank", "rony city bank"],
   authors: [{ name: "Arafat Rony", url: "https://arafatrony.com" }],
   creator: "Arafat Rony",
@@ -33,15 +33,15 @@ export const metadata = {
     type: "website",
     locale: "en_US",
     url: "https://arafatrony.com",
-    siteName: "My Awesome Website",
-    title: "My Awesome Website",
+    siteName: "ARAFAT RONY",
+    title: "ARAFAT RONY - Full Stack Web Developer & Banker",
     description:
-      "Hi, I’m Arafat Rony, — a full-time banker and a passionate part-time full-stack web developer. While I spend my days navigating the world of finance, I dedicate my off-hours to exploring my long-time hobby: building powerful, user-centric digital experiences. With expertise in both front-end and back-end technologies, I design, develop, and maintain everything from small tools to enterprise-level applications. My work spans a wide range of industries and platforms, including web banking systems, social projects, multivendor e-commerce, LMS platforms, affiliate blogs, startups, SaaS solutions, and web apps. Whether you're focused on long-term sustainability, performance, security, or impact, I’m here to collaborate and empower innovation—one line of code at a time.",
+      "Welcome to the world of Arafat Rony, a full-time banker and a passionate part-time full-stack web developer.",
     images: [
       {
-        url: "https://arafatrony.com/static/media/formal.c93d0f750540aeca86bb.jpg",
-        width: 1200,
-        height: 630,
+        url: formal.src,
+        width: 400,
+        height: 400,
         alt: "Home - Arafat Rony",
       },
     ],
@@ -49,13 +49,13 @@ export const metadata = {
 
   // Twitter Cards
   twitter: {
-    card: "summary_large_image",
-    site: "@yourtwitterhandle",
-    creator: "@yourtwitterhandle",
+    card: formal.src,
+    site: "@ArafatRony1999",
+    creator: "@ArafatRony1999",
     title: "Home - Arafat Rony",
     description:
-      "Hi, I’m Arafat Rony, — a full-time banker and a passionate part-time full-stack web developer. While I spend my days navigating the world of finance, I dedicate my off-hours to exploring my long-time hobby: building powerful, user-centric digital experiences. With expertise in both front-end and back-end technologies, I design, develop, and maintain everything from small tools to enterprise-level applications. My work spans a wide range of industries and platforms, including web banking systems, social projects, multivendor e-commerce, LMS platforms, affiliate blogs, startups, SaaS solutions, and web apps. Whether you're focused on long-term sustainability, performance, security, or impact, I’m here to collaborate and empower innovation—one line of code at a time.",
-    images: ["https://arafatrony.com/static/media/formal.c93d0f750540aeca86bb.jpg"],
+      "Welcome to the world of Arafat Rony, a full-time banker and a passionate part-time full-stack web developer.",
+    images: [formal.src],
   },
 
   // Robots and indexing

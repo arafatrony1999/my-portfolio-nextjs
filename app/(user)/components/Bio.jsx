@@ -8,7 +8,7 @@ const Bio = () => {
             <div className='bio'>
                 <div className="w-100">
                     <div className="bio-cover w-100 d-flex">
-                        <div className="p-10 w-75">
+                        <div className="banner-content p-10 col-lg-8 col-12">
                             <h3 className='bio-title'>Hi, I am<span className='colored-text'>SAYEED ARAFAT RONY</span></h3>
                             <p className='bio-description py-3'>I am a passionate web developer with experience in building dynamic and responsive websites. I specialize in React and Next.js, and I love creating user-friendly interfaces.</p>
                             <Link href='/contact' className='my-btn colored-btn'>Contact Me</Link>

@@ -483,13 +483,22 @@
 
 
 .bio-cover{
-    background: #F8F8F8;
-    /* background: #F06233; */
-    padding-bottom: 150px;
+    width: 100%;
+    min-height: 400px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url('/images/banner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: #F06233 4px solid;
 }
 
+.banner-content {
+    color: white;
+}
 .my img{
-  margin-top: -150px;
+    margin-top: -150px;
 }
 
 @media (max-width: 991px){
