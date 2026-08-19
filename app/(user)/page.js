@@ -36,7 +36,7 @@ export default function Home() {
         <AboutSection />
         <Hr />
         <div className="w-100 d-flex justify-content-center px-2">
-            <a target='_blank' rel='noreferrer' href="/" className="inline-block my-btn colored-btn my-5 mx-auto text-center">download resume</a>
+            <a target='_blank' rel='noreferrer' href="/cv/cv.pdf" className="inline-block my-btn colored-btn my-5 mx-auto text-center">download resume</a>
         </div>
         <Hr />
         <SmallTitle normal='MY' colored='SKILLS' />

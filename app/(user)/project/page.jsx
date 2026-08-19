@@ -1,8 +1,9 @@
 import ContactSection from "../components/ContactSection";
-import FullPortfolio from "../components/FullPortfolio";
 import HireMeAdd from "../components/HireMeAdd";
-import PortfolioRight from "../components/PortfolioRight";
 import SubscriberSection from "../components/SubscriberSection";
+import PortfolioSkeleton from "../components/BlogSkeleton";
+import Portfolio from "./Portfolio";
+import { Suspense } from "react";
 
 const ProjectPage = async (props) => {
     const searchParam = await props.searchParams;
@@ -11,21 +12,14 @@ const ProjectPage = async (props) => {
     const data = await res.json();
     const project = data[0];
 
-    console.log(project)
-
     return (
         <div className='container-fluid'>
             <div className="container">
                 <HireMeAdd />
 
-                <div className="row">
-                    <div className="col-12 col-md-8 py-2">
-                        <FullPortfolio portfolio={project} />
-                    </div>
-                    <div className="col-12 col-md-4 py-2">
-                        <PortfolioRight />
-                    </div>
-                </div>
+                <Suspense fallback={<PortfolioSkeleton />}>
+                    <Portfolio project={project} />
+                </Suspense>
             </div>
 
             <SubscriberSection />

@@ -18,7 +18,7 @@ const PortfolioSection = async () => {
             <ClientPortfolioSection categories={categories} portfolios={portfolios} />
 
             <div className="text-center my-5 mx-3">
-                <ColoredBtn btnLink='projects' btnText='GO TO ALL'  />
+                <ColoredBtn btnLink='portfolios' btnText='GO TO ALL'  />
             </div>
         </>
     )

@@ -1,10 +1,26 @@
-"use client"
+"use client";
+
 import Slider from "react-slick";
+import { useEffect, useState } from "react";
+import axios from "axios";
+import Image from "next/image";
 
 const AboutCarousel = () => {
 
-    const res = fetch('https://portfolioapi.arafatrony.com/api/getExperience', {cache: 'no-store'});
-    const experience = res.json();
+    const [experience, setExperience] = useState([]);
+
+    useEffect(() => {
+        axios.get('https://portfolioapi.arafatrony.com/api/getExperience')
+        .then((res) => {
+            setExperience(res.data);
+        })
+        .catch((error) => {
+            console.log('error', error);
+        })
+    }, []);
+
+    // const res = await fetch('https://portfolioapi.arafatrony.com/api/getExperience', {cache: 'no-store'});
+    // const experience = await res.json();
 
     var settings = {
         dots: false,

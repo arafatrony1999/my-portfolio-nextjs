@@ -25,6 +25,8 @@ body{
     display: none;
 }
 .main-logo{
+    /* display: block;
+    height: 100px; */
     height: unset;
     width: unset;
     margin: 0;
@@ -125,14 +127,23 @@ body{
 
     .main-logo{
         margin: 0 auto;
+        height: 100%;
     }
+    .main-logo img{
+        height: 100%;
+        width: auto;
+    }
+
     .responsive-logo{
         display: block;
-        border-radius: 50%;
     }
     .responsive-logo.img{
         height: 55px;
         width: 55px;
+    }
+    .responsive-logo img{
+        height: 100%;
+        width: auto;
         border-radius: 50%;
     }
     .menu-bar-icon{

@@ -2,8 +2,8 @@ import Link from 'next/link'
 
 const BlackBtn = () => {
     return (
-        <Link href='/projects' className='my-btn black-btn'>
-            PORTFOLIO
+        <Link href='/portfolios' className='my-btn black-btn'>
+            PROJECTS
         </Link>
     )
 }

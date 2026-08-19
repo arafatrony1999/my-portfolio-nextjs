@@ -491,7 +491,7 @@
     background-position: center;
     background-repeat: no-repeat;
     border-bottom: #F06233 4px solid;
-    aspect-ratio: 1983 / 793;
+    aspect-ratio: 1983 / 600;
 }
 
 .banner-content {
@@ -499,6 +499,9 @@
     justify-content: center;
     flex-direction: column;
     color: white;
+}
+.my{
+    border-bottom:#F06233 4px solid;
 }
 .my img{
     margin-top: -150px;
@@ -722,5 +725,16 @@
     }
     .my img{
         margin-top: 0;
+    }
+
+    .pricing-icon{
+        width: 100%;
+    }
+
+    .contract-left{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
     }
 }
