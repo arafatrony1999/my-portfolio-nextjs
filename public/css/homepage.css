@@ -484,7 +484,6 @@
 
 .bio-cover{
     width: 100%;
-    min-height: 400px;
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
         url('/images/banner.png');
@@ -492,9 +491,13 @@
     background-position: center;
     background-repeat: no-repeat;
     border-bottom: #F06233 4px solid;
+    aspect-ratio: 1983 / 793;
 }
 
 .banner-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
     color: white;
 }
 .my img{
@@ -685,5 +688,33 @@
 
     .xxxxxxx svg{
         margin: auto !important;
+    }
+
+
+    .banner-content {
+        font-size: 10px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        color: white;
+    }
+    .my{
+        padding: 0;
+    }
+    .my .my-left{
+        display: none;
+    }
+    .my .my-right{
+        width: 100%;
+        padding: 20px;
+    }
+    .my .d-flex{
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    .my img{
+        margin-top: 0;
     }
 }
