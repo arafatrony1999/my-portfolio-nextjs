@@ -27,6 +27,7 @@ export const metadata = {
   keywords: ["arafat", "arafat rony", "arafatrony", "rony", "sayeed arafat rony", "sayeed", "sayeed arafat"," web developer", "full stack developer", "front end developer", 'back end developer', "javascript", "react", "web development", "software engineer", "software development", "portfolio", "banker and web developer", "city bank", "arafat rony city bank", "arafat city bank", "rony city bank"],
   authors: [{ name: "Arafat Rony", url: "https://arafatrony.com" }],
   creator: "Arafat Rony",
+  themeColor: "#F06233",
 
   // Open Graph (Facebook, LinkedIn, WhatsApp, etc.)
   openGraph: {
