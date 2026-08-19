@@ -691,6 +691,12 @@
     }
 
 
+    .bio-cover{
+        background-image:
+            linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+            url('/images/banner2.png');
+        aspect-ratio: 1402 / 1000;
+    }
     .banner-content {
         font-size: 10px;
         display: flex;
