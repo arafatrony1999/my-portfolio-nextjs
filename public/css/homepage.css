@@ -507,6 +507,11 @@
     margin-top: -150px;
 }
 
+.my-pricing-btn a{
+    font-size: 14px !important;
+    padding: 6px 10px !important;
+}
+
 @media (max-width: 991px){
     .colored-text{
         margin-left: 10px;

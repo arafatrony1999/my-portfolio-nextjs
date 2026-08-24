@@ -29,7 +29,7 @@ const PricingSection = async () => {
                                     }
             
                                     
-                                    <div className="text-center my-2 w-100">
+                                    <div className="text-center my-2 w-100 my-pricing-btn">
                                         <ColoredBtn btnLink={`/get_service?package_id=${price.id}`} btnText='Choose this package'  />
                                     </div>
                                 </div>
