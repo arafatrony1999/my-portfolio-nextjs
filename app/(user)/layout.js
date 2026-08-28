@@ -20,14 +20,13 @@ export const metadata = {
   metadataBase: new URL("https://arafatrony.com"),
   title: {
     default: "Home - Arafat Rony",
-    template: "%s | Home - Arafat Rony",
+    template: "%s | Arafat Rony",
   },
   description:
     "Welcome to the world of Arafat Rony, a full-time banker and a passionate part-time full-stack web developer.",
   keywords: ["arafat", "arafat rony", "arafatrony", "rony", "sayeed arafat rony", "sayeed", "sayeed arafat"," web developer", "full stack developer", "front end developer", 'back end developer', "javascript", "react", "web development", "software engineer", "software development", "portfolio", "banker and web developer", "city bank", "arafat rony city bank", "arafat city bank", "rony city bank"],
   authors: [{ name: "Arafat Rony", url: "https://arafatrony.com" }],
   creator: "Arafat Rony",
-  themeColor: "#F06233",
 
   // Open Graph (Facebook, LinkedIn, WhatsApp, etc.)
   openGraph: {
@@ -51,8 +50,8 @@ export const metadata = {
   // Twitter Cards
   twitter: {
     card: formal.src,
-    site: "@ArafatRony1999",
-    creator: "@ArafatRony1999",
+    site: "https://arafatrony.com",
+    creator: "Arafat Rony",
     title: "Home - Arafat Rony",
     description:
       "Welcome to the world of Arafat Rony, a full-time banker and a passionate part-time full-stack web developer.",
