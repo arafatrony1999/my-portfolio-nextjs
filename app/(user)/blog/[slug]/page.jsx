@@ -9,7 +9,7 @@ export async function generateMetadata({ params }) {
     const slug = (await params).slug
     
     // fetch post information
-    const getPost = await fetch(`https://portfolioapi.arafatrony.com/api/blog?slug=${slug}`)
+    const getPost = await fetch(`https://portfolioapi.arafatrony.com/api/blog?slug=${slug}`, { cache: "no-store", })
     .then((res) =>
         res.json()
     )
