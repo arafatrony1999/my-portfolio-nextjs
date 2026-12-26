@@ -1,5 +1,13 @@
+:root {
+    color-scheme: light;
+}
+
+html {
+    color-scheme: light;
+}
 body{
-    background: white;
+    background-color: #ffffff;
+    color: #222222;
 }
 .homepage{
     width: 100vw;
