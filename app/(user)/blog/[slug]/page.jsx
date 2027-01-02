@@ -27,8 +27,6 @@ export async function generateMetadata({ params }) {
             images: [
                 {
                     url: post.image, // dynamically fetched OG image
-                    width: 1200,
-                    height: 630,
                     alt: post.title,
                 },
             ],
@@ -38,6 +36,9 @@ export async function generateMetadata({ params }) {
             title: post.title,
             description: post.meta_description,
             images: [post.image],
+        },
+        alternates: {
+            canonical: `/blog/${slug}`
         },
     };
 }

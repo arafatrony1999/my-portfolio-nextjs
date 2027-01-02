@@ -41,16 +41,15 @@ export const metadata = {
     images: [
       {
         url: formal.src,
-        width: 400,
-        height: 400,
         alt: "Home - Arafat Rony",
       },
     ],
+    siteName: "ARAFAT RONY"
   },
 
   // Twitter Cards
   twitter: {
-    card: formal.src,
+    card: 'summary_large_image',
     site: "https://arafatrony.com",
     creator: "Arafat Rony",
     title: "Home - Arafat Rony",
@@ -73,9 +72,9 @@ export const metadata = {
   },
 
   // Canonical URL
-  alternates: {
-    canonical: "https://arafatrony.com",
-  },
+  // alternates: {
+  //   canonical: "https://arafatrony.com",
+  // },
 };
 
 export const viewport = {
